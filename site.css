@@ -8,7 +8,7 @@
   --accent: #00A3FF;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration: none; }
 h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.035em; line-height: 1.05; }
@@ -123,6 +123,7 @@ footer { border-top: 1px solid var(--line); padding: 64px 0 40px; font-size: 14p
   .companies a { grid-template-columns: 36px 1fr; }
   .companies .tag { grid-column: 2; grid-row: auto; }
   .notify-form { flex-direction: column; }
+  .notify-input { flex: none; }
   .notify-form .btn { justify-content: center; }
 }
 
