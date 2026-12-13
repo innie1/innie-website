@@ -3,160 +3,155 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="INNIE Group — Building simple, useful products and services that help people and businesses move forward." />
-  
+  <meta name="description" content="INNIE GROUP is a Warri, Delta State company. We run Washlie laundry in Ekpan, build StoreFlow for Nigerian shops, and put local businesses online with INNIE Tech." />
+
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="INNIE Group — Building simple, useful products & services" />
-  <meta property="og:description" content="Be the first to test what we're building. Private beta access, early releases, and launch updates." />
+  <meta property="og:title" content="INNIE GROUP — Real businesses, built in Warri" />
+  <meta property="og:description" content="Washlie laundry in Ekpan, StoreFlow for Nigerian shops, and INNIE Tech websites for local businesses." />
   <meta property="og:image" content="https://innie-website-three.vercel.app/assets/og-image.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="INNIE Group — Building simple, useful products &amp; services" />
-  <meta property="og:site_name" content="INNIE Group" />
+  <meta property="og:image:alt" content="INNIE GROUP" />
+  <meta property="og:site_name" content="INNIE GROUP" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@inniegroup" />
   <meta name="twitter:creator" content="@inniegroup" />
-  <meta name="twitter:title" content="INNIE Group — Building simple, useful products & services" />
-  <meta name="twitter:description" content="Be the first to test what we're building. Private beta access, early releases, and launch updates." />
+  <meta name="twitter:title" content="INNIE GROUP — Real businesses, built in Warri" />
+  <meta name="twitter:description" content="Washlie laundry in Ekpan, StoreFlow for Nigerian shops, and INNIE Tech websites for local businesses." />
   <meta name="twitter:image" content="https://innie-website-three.vercel.app/assets/og-image.png" />
-  <meta name="twitter:image:alt" content="INNIE Group — Building simple, useful products &amp; services" />
+  <meta name="twitter:image:alt" content="INNIE GROUP" />
 
-  <title>INNIE — Home</title>
+  <title>INNIE GROUP — Warri, Delta State</title>
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap" />
+  <link rel="stylesheet" href="site.css" />
 </head>
 <body>
 
-  <!-- Site Header -->
-  <header class="site-header">
-    <a class="brand-logo" href="index.html" aria-label="INNIE home">INNIE</a>
-    <nav class="nav-links" aria-label="Main">
-      <a class="nav-link" href="index.html#products">Products &amp; Services</a>
-      <a class="nav-link nav-link-secondary" href="about.html">About</a>
-      <a class="nav-cta" href="about.html#contact">Contact Us</a>
+  <header class="top">
+    <a class="logo" href="index.html">INNIE <span>GROUP</span></a>
+    <nav aria-label="Main">
+      <a class="hide-sm" href="#businesses">What we run</a>
+      <a class="hide-sm" href="about.html">About</a>
+      <a class="btn btn-ink btn-sm" href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main class="main-wrapper">
-
-    <!-- Hero / Notify Section -->
-    <section class="hero-section" id="top" aria-labelledby="hero-title">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <p class="hero-badge"><span class="badge-dot" aria-hidden="true"></span>Be the first to know</p>
-      <h1 class="hero-title" id="hero-title">Something <span class="accent-text">new</span> is coming.</h1>
-      <p class="hero-subtitle">Be the first to test what we're building. Leave your email for private beta invites, launch-day access, and insider updates.</p>
-
-      <form class="notify-form" id="email-form">
-        <label class="sr-only" for="email">Email address</label>
-        <input class="notify-input" id="email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required />
-        <button class="notify-btn" id="notify-button" type="submit">
-          <span class="btn-text">Notify me</span>
-        </button>
-      </form>
-      <div class="notify-feedback-wrapper" id="form-note-wrapper">
-        <p class="notify-feedback" id="form-note" role="status" aria-live="polite"></p>
-        <div class="post-signup-prompt" id="post-signup-prompt" style="display: none;">
-          <a class="post-signup-x-btn" href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;" aria-hidden="true">
-              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-            </svg>
-            <span>Follow @inniegroup on X for progress updates &rarr;</span>
-          </a>
+  <main>
+    <section class="hero" id="top">
+      <div>
+        <p class="kicker">Warri, Delta State, Nigeria</p>
+        <h1>We build and run <mark>real businesses</mark> in Warri.</h1>
+        <p class="lede">INNIE GROUP runs Washlie laundry in Ekpan, builds StoreFlow for Nigerian shops, and puts local businesses online through INNIE Tech.</p>
+        <div class="ctas">
+          <a class="btn btn-wa" href="https://wa.me/2349028733212" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn" href="#businesses">See what we run</a>
         </div>
       </div>
+      <!-- Swap for: <img src="assets/photos/washlie-front.jpg" alt="Washlie shop front in Ekpan" /> -->
+      <div class="photo">Washlie shop front, with the sign</div>
     </section>
 
-    <!-- What INNIE builds -->
-    <section class="pillars-section" aria-label="What we build">
-      <div class="pillar">
-        <span class="pillar-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
-        </span>
-        <h3>Simple</h3>
-        <p>Easy to use from the start, so people can focus on what matters.</p>
-      </div>
-      <div class="pillar">
-        <span class="pillar-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
-        </span>
-        <h3>Useful</h3>
-        <p>Built to solve real problems for people and businesses.</p>
-      </div>
-      <div class="pillar">
-        <span class="pillar-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4l-5.2 2.7 1-5.8L3.5 9.2l5.9-.9z"/></svg>
-        </span>
-        <h3>Made to last</h3>
-        <p>Designed with care for quality and a lasting impact.</p>
-      </div>
-    </section>
+    <div class="band" aria-hidden="true">
+      <p>INNIE | Washlie <b>/</b> StoreFlow <b>/</b> INNIE Tech <b>/</b> INNIE | Washlie <b>/</b> StoreFlow <b>/</b> INNIE Tech</p>
+    </div>
 
-    <!-- Products & Services Section -->
-    <section class="products-section" id="products" aria-labelledby="products-title">
-      <p class="eyebrow-blue">What we're building</p>
-      <h2 class="products-title" id="products-title">Products &amp; Services</h2>
-      <p class="products-subtitle">Tap any item to learn more and rate our releases.</p>
-
-      <div class="products-grid" id="product-grid"></div>
-      <div class="empty-products-notice" id="empty-state">
-        <span class="empty-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-        </span>
-        <h3>Our first releases are on the way</h3>
-        <p>Products and services will appear here when they are published. Leave your email above to hear first.</p>
-        <a class="empty-cta" href="#top">Get notified</a>
-      </div>
-    </section>
-
-    <!-- About & Follow -->
-    <section class="about-strip" id="about" aria-label="About INNIE">
-      <a class="about-card" href="about.html">
-        <div class="about-card-text">
-          <p class="eyebrow-blue">About INNIE</p>
-          <h2>Products that solve real problems.</h2>
-          <p>INNIE is a company focused on building simple, useful products and services that solve real problems and create lasting impact.</p>
-          <span class="text-link">Learn more about us &rarr;</span>
+    <section class="section" id="businesses">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What we run</h2>
+          <p>Three businesses, all working today. Washlie runs on StoreFlow, and INNIE Tech brings other shops online.</p>
         </div>
-        <div class="about-card-logo">
-          <img class="innie-logo-img" src="assets/logo.svg" alt="INNIE GROUP logo" />
-        </div>
-      </a>
 
-      <a class="follow-card" href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">
-        <span class="follow-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </span>
-        <h3>Follow the build</h3>
-        <p>Company updates, announcements, and articles are shared regularly as we build.</p>
-        <span class="follow-handle">@inniegroup &rarr;</span>
-      </a>
+        <article class="biz" id="washlie">
+          <div>
+            <span class="biz-num">01</span><br />
+            <span class="biz-tag">Laundry &amp; dry cleaning</span>
+            <h3>INNIE <span>|</span> Washlie</h3>
+            <p>Washing, dry cleaning and ironing in Ekpan, Warri. Drop off your clothes and pick them up clean and folded.</p>
+            <ul class="facts">
+              <li><b>Where</b> Ekpan, Uvwie, Warri</li>
+              <li><b>Open</b> 8 AM to 7 PM</li>
+            </ul>
+            <div class="links">
+              <a class="btn btn-wa btn-sm" href="https://wa.me/2349168964578" target="_blank" rel="noopener">WhatsApp Washlie</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Washlie+laundry+Ekpan+Warri" target="_blank" rel="noopener">Find us on Google Maps</a>
+            </div>
+          </div>
+          <div class="photo">Inside Washlie: clothes being folded or ironed</div>
+        </article>
+
+        <article class="biz" id="storeflow">
+          <div>
+            <span class="biz-num">02</span><br />
+            <span class="biz-tag">Software for shops</span>
+            <h3>StoreFlow</h3>
+            <p>One app for Nigerian shops. Customers order online, and the shop handles orders, staff, prices and receipts in one place. Washlie runs on it every day.</p>
+            <div class="links">
+              <a class="btn btn-ink btn-sm" href="https://storeflow-customer.vercel.app" target="_blank" rel="noopener">Open StoreFlow</a>
+            </div>
+          </div>
+          <div class="photo">StoreFlow on a phone (a screenshot works)</div>
+        </article>
+
+        <article class="biz" id="innie-tech">
+          <div>
+            <span class="biz-num">03</span><br />
+            <span class="biz-tag">Websites &amp; Google Maps</span>
+            <h3>INNIE Tech</h3>
+            <p>We get Warri and Effurun businesses found online with a clean website and a Google Maps listing, so customers can see you, call you and find your shop.</p>
+            <div class="links">
+              <a class="btn btn-wa btn-sm" href="https://wa.me/2349028733212" target="_blank" rel="noopener">WhatsApp INNIE Tech</a>
+              <a class="btn btn-sm" href="https://innie-tech.vercel.app" target="_blank" rel="noopener">See our work</a>
+            </div>
+          </div>
+          <div class="photo">A website we built, shown on a phone</div>
+        </article>
+      </div>
     </section>
 
+    <section class="section next" id="products">
+      <div class="wrap">
+        <div>
+          <h2>More software is on the way.</h2>
+          <p>Leave your email and we'll tell you when it's out.</p>
+        </div>
+        <div>
+          <form class="notify-form" id="email-form">
+            <label class="sr-only" for="email">Email address</label>
+            <input class="notify-input" id="email" name="email" type="email" placeholder="Your email" autocomplete="email" required />
+            <button class="btn btn-ink" type="submit"><span class="btn-text">Notify me</span></button>
+          </form>
+          <p id="form-note" role="status" aria-live="polite"></p>
+          <p id="post-signup-prompt" style="display: none;"><a class="post-signup-x-btn" href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">Follow @inniegroup on X &rarr;</a></p>
+        </div>
+        <div class="products-grid" id="product-grid" style="display: none;"></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2>Talk to us <span>today.</span></h2>
+        <ul class="contact-list">
+          <li><span>WhatsApp</span><a href="https://wa.me/2349028733212" target="_blank" rel="noopener">0902 873 3212</a></li>
+          <li><span>Washlie</span><a href="https://wa.me/2349168964578" target="_blank" rel="noopener">0916 896 4578</a></li>
+          <li><span>Email</span><a href="mailto:inniegroup@gmail.com">inniegroup@gmail.com</a></li>
+          <li><span>X</span><a href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">@inniegroup</a></li>
+          <li><span>Based in</span><strong>Warri, Delta State, Nigeria</strong></li>
+        </ul>
+      </div>
+    </section>
   </main>
 
-  <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <img class="innie-logo-footer" src="assets/logo.svg" alt="INNIE GROUP" />
-        <p class="footer-tagline">Building simple, useful products that help people and businesses move forward.</p>
-      </div>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="index.html#products">Products &amp; Services</a>
-        <a href="about.html">About</a>
-        <a href="about.html#contact">Contact</a>
-        <a class="footer-social-link" href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer" aria-label="Follow INNIE on X">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          <span>@inniegroup</span>
-        </a>
-      </nav>
-    </div>
-    <p class="footer-copyright">&copy; INNIE GROUP</p>
-  </footer>
+  <footer>&copy; INNIE GROUP, Warri &middot; <a href="about.html">About</a></footer>
+
+  <a class="btn btn-wa wa-float" href="https://wa.me/2349028733212" target="_blank" rel="noopener" aria-label="Chat with INNIE GROUP on WhatsApp">WhatsApp</a>
 
   <script src="content.js"></script>
   <script src="app.js"></script>
