@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="About INNIE GROUP, a Warri, Delta State company running Washlie laundry, StoreFlow and INNIE Tech." />
+  <meta name="description" content="About INNIE GROUP, the company behind StoreFlow, INNIE Tech and Washlie." />
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="About INNIE GROUP" />
-  <meta property="og:description" content="A Warri, Delta State company running Washlie laundry, StoreFlow and INNIE Tech." />
+  <meta property="og:description" content="The company behind StoreFlow, INNIE Tech and Washlie." />
   <meta property="og:image" content="https://innie-website-three.vercel.app/assets/og-image.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
@@ -21,7 +21,7 @@
   <meta name="twitter:site" content="@inniegroup" />
   <meta name="twitter:creator" content="@inniegroup" />
   <meta name="twitter:title" content="About INNIE GROUP" />
-  <meta name="twitter:description" content="A Warri, Delta State company running Washlie laundry, StoreFlow and INNIE Tech." />
+  <meta name="twitter:description" content="The company behind StoreFlow, INNIE Tech and Washlie." />
   <meta name="twitter:image" content="https://innie-website-three.vercel.app/assets/og-image.png" />
   <meta name="twitter:image:alt" content="INNIE GROUP" />
 
@@ -29,53 +29,78 @@
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="site.css" />
 </head>
 <body>
 
   <header class="top">
-    <a class="logo" href="index.html">INNIE <span>GROUP</span></a>
-    <nav aria-label="Main">
-      <a class="hide-sm" href="index.html#businesses">What we run</a>
-      <a class="hide-sm" href="about.html">About</a>
-      <a class="btn btn-ink btn-sm" href="#contact">Contact</a>
-    </nav>
+    <div class="wrap">
+      <a class="logo" href="index.html">INNIE<small>GROUP</small></a>
+      <nav aria-label="Main">
+        <a class="hide-sm" href="index.html#companies">Companies</a>
+        <a class="hide-sm" href="about.html">About</a>
+        <a class="btn btn-light" href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="wrap about">
-      <div>
-        <p class="kicker">About us</p>
-        <h1>Started in Warri. Built for Warri.</h1>
-        <p class="lede">INNIE GROUP is a holding company based in Warri, Delta State. Every business we run carries the INNIE name.</p>
-        <p>We started with what people here use every day: a laundry. Running Washlie showed us what Nigerian shops actually need to manage orders, staff and receipts, so we built StoreFlow. INNIE Tech helps other local businesses get the same thing: a proper website and a place on Google Maps.</p>
-        <p>We keep things simple, we answer on WhatsApp, and we build what we use ourselves.</p>
-        <div class="ctas">
-          <a class="btn btn-wa" href="https://wa.me/2349028733212" target="_blank" rel="noopener">Chat on WhatsApp</a>
-          <a class="btn" href="index.html#businesses">See what we run</a>
-        </div>
+    <section class="hero">
+      <div class="wrap about-text">
+        <p class="label">About</p>
+        <h1>One company. Software and the businesses that run on it.</h1>
+        <p>INNIE GROUP builds products and runs businesses under one name. Each company carries the INNIE standard: simple to use, honest about what it does, and built to last.</p>
+        <p>We started with a laundry. Running Washlie showed us what shops need to manage orders, staff and receipts, so we built StoreFlow. INNIE Tech brings that same care to other businesses with websites and Google Maps listings.</p>
+        <p>We use everything we build, and we fix what we find.</p>
       </div>
-      <div class="photo">You or the team at work</div>
     </section>
 
-    <section class="section contact" id="contact">
+    <section class="section cta" id="contact">
       <div class="wrap">
-        <h2>Talk to us <span>today.</span></h2>
-        <ul class="contact-list">
-          <li><span>WhatsApp</span><a href="https://wa.me/2349028733212" target="_blank" rel="noopener">0902 873 3212</a></li>
-          <li><span>Washlie</span><a href="https://wa.me/2349168964578" target="_blank" rel="noopener">0916 896 4578</a></li>
-          <li><span>Email</span><a href="mailto:inniegroup@gmail.com">inniegroup@gmail.com</a></li>
-          <li><span>X</span><a href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">@inniegroup</a></li>
-          <li><span>Based in</span><strong>Warri, Delta State, Nigeria</strong></li>
-        </ul>
+        <h2>Let's work together.</h2>
+        <div class="row">
+          <a class="btn btn-light" href="mailto:inniegroup@gmail.com">Email us</a>
+          <a class="btn" href="https://wa.me/2349028733212" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>&copy; INNIE GROUP, Warri &middot; <a href="index.html">Home</a></footer>
-
-  <a class="btn btn-wa wa-float" href="https://wa.me/2349028733212" target="_blank" rel="noopener" aria-label="Chat with INNIE GROUP on WhatsApp">WhatsApp</a>
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div class="brand">
+          <a class="logo" href="index.html">INNIE<small>GROUP</small></a>
+          <p class="muted" style="margin-top: 12px;">Warri, Nigeria</p>
+        </div>
+        <div>
+          <h4>Companies</h4>
+          <ul>
+            <li><a href="https://storeflow-customer.vercel.app" target="_blank" rel="noopener">StoreFlow</a></li>
+            <li><a href="https://innie-tech.vercel.app" target="_blank" rel="noopener">INNIE Tech</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Washlie+laundry+Ekpan+Warri" target="_blank" rel="noopener">Washlie</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">X</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:inniegroup@gmail.com">inniegroup@gmail.com</a></li>
+            <li><a href="https://wa.me/2349028733212" target="_blank" rel="noopener">0902 873 3212</a></li>
+            <li><a href="https://wa.me/2349168964578" target="_blank" rel="noopener">Washlie: 0916 896 4578</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">&copy; INNIE GROUP</p>
+    </div>
+  </footer>
 
   <!-- Visitor counts: Vercel Web Analytics (no cookies, no personal data) -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
