@@ -39,6 +39,7 @@
       <a class="logo" href="index.html">INNIE<small>GROUP</small></a>
       <nav aria-label="Main">
         <a class="hide-sm" href="#companies">Companies</a>
+        <a class="hide-sm" href="#updates">Updates</a>
         <a class="hide-sm" href="about.html">About</a>
         <a class="btn btn-light" href="#contact">Contact</a>
       </nav>
@@ -48,11 +49,11 @@
   <main>
     <section class="hero">
       <div class="wrap">
-        <h1>We build software, and run the businesses that use it.</h1>
-        <p class="lede">INNIE GROUP is a company of products and businesses. StoreFlow runs shops, INNIE Tech puts businesses online, and Washlie runs on our own software every day.</p>
+        <h1>We build software and run businesses.</h1>
+        <p class="lede">StoreFlow, INNIE Tech and Washlie.</p>
         <div class="row">
-          <a class="btn btn-light" href="#companies">Our companies</a>
-          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn btn-light" href="#updates">Get updates</a>
+          <a class="btn" href="#companies">Our companies</a>
         </div>
         <div class="showcase" aria-label="StoreFlow and INNIE Tech on a phone">
           <div class="phone"><img src="assets/shots/storeflow.jpg" alt="The StoreFlow ordering app" /></div>
@@ -61,22 +62,42 @@
       </div>
     </section>
 
+    <section class="signup-wrap" id="updates">
+      <div class="wrap">
+        <div class="signup">
+          <div>
+            <h2>Get updates from INNIE.</h2>
+            <p class="muted">Be first to hear about new products.</p>
+          </div>
+          <div>
+            <form class="notify-form" id="email-form">
+              <label class="sr-only" for="email">Email address</label>
+              <input class="notify-input" id="email" name="email" type="email" placeholder="Your email" autocomplete="email" required />
+              <button class="btn btn-light" type="submit"><span class="btn-text">Notify me</span></button>
+            </form>
+            <p id="form-note" role="status" aria-live="polite"></p>
+            <p id="post-signup-prompt" style="display: none;"><a href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">Follow @inniegroup on X &rarr;</a></p>
+          </div>
+        </div>
+        <div class="products-grid" id="product-grid" style="display: none;"></div>
+      </div>
+    </section>
+
     <section class="section" id="companies">
       <div class="wrap">
-        <p class="label">Companies</p>
-        <h2>Three businesses. One way of working.</h2>
+        <h2>Our companies.</h2>
         <ul class="companies">
           <li><a href="https://storeflow-customer.vercel.app" target="_blank" rel="noopener">
-            <span class="num">01</span><h3>StoreFlow <span class="arrow">&nearr;</span></h3><span class="tag">Software</span>
-            <p>Ordering and store management for shops.</p>
+            <span class="num">01</span><h3>StoreFlow <span class="arrow">&nearr;</span></h3>
+            <p>Ordering for shops.</p>
           </a></li>
           <li><a href="https://innie-tech.vercel.app" target="_blank" rel="noopener">
-            <span class="num">02</span><h3>INNIE Tech <span class="arrow">&nearr;</span></h3><span class="tag">Services</span>
-            <p>Websites and Google Maps listings for businesses.</p>
+            <span class="num">02</span><h3>INNIE Tech <span class="arrow">&nearr;</span></h3>
+            <p>Websites for businesses.</p>
           </a></li>
           <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Washlie+laundry+Ekpan+Warri" target="_blank" rel="noopener">
-            <span class="num">03</span><h3>INNIE | Washlie <span class="arrow">&nearr;</span></h3><span class="tag">Laundry</span>
-            <p>Laundry and dry cleaning, run on StoreFlow.</p>
+            <span class="num">03</span><h3>INNIE | Washlie <span class="arrow">&nearr;</span></h3>
+            <p>Laundry and dry cleaning.</p>
           </a></li>
         </ul>
       </div>
@@ -85,9 +106,8 @@
     <section class="section">
       <div class="wrap spot">
         <div>
-          <p class="label">StoreFlow</p>
           <h2>Scan. Order. Collect.</h2>
-          <p>Customers order from any StoreFlow shop in under a minute, with no account. Shops manage orders, staff, prices and receipts in one place. Washlie runs on it every day.</p>
+          <p>Order from any StoreFlow shop in under a minute.</p>
           <a class="btn btn-light" href="https://storeflow-customer.vercel.app" target="_blank" rel="noopener">Open StoreFlow &nearr;</a>
         </div>
         <div class="phone"><img src="assets/shots/storeflow.jpg" alt="" loading="lazy" /></div>
@@ -96,33 +116,11 @@
 
     <section class="section">
       <div class="wrap">
-        <p class="label">How we work</p>
-        <h2>Small company. High standards.</h2>
         <ul class="principles">
-          <li><h3><span>01</span>We use what we build.</h3><p>Washlie takes its orders on StoreFlow, so we feel every problem first and fix it.</p></li>
-          <li><h3><span>02</span>Simple beats clever.</h3><p>Products people can use on day one, without training.</p></li>
-          <li><h3><span>03</span>Built to last.</h3><p>We would rather build one thing well than launch ten.</p></li>
+          <li><h3><span>01</span>We use what we build.</h3></li>
+          <li><h3><span>02</span>Simple beats clever.</h3></li>
+          <li><h3><span>03</span>Built to last.</h3></li>
         </ul>
-      </div>
-    </section>
-
-    <section class="section" id="products">
-      <div class="wrap updates">
-        <div>
-          <p class="label">Updates</p>
-          <h2>More is on the way.</h2>
-        </div>
-        <div>
-          <p class="muted" style="margin-bottom: 16px;">Leave your email to hear when new products launch.</p>
-          <form class="notify-form" id="email-form">
-            <label class="sr-only" for="email">Email address</label>
-            <input class="notify-input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
-            <button class="btn btn-light" type="submit"><span class="btn-text">Notify me</span></button>
-          </form>
-          <p id="form-note" role="status" aria-live="polite"></p>
-          <p id="post-signup-prompt" style="display: none;"><a href="https://x.com/inniegroup" target="_blank" rel="noopener noreferrer">Follow @inniegroup on X &rarr;</a></p>
-        </div>
-        <div class="products-grid" id="product-grid" style="display: none;"></div>
       </div>
     </section>
 

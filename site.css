@@ -65,13 +65,11 @@ p { margin: 0; }
 .spot .phone { width: 260px; margin: 0 auto; }
 
 /* Principles */
-.principles { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 40px; }
+.principles { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px; }
 .principles h3 { font-size: clamp(24px, 3vw, 32px); }
 .principles h3 span { color: var(--muted); margin-right: 10px; }
-.principles p { color: var(--muted); margin-top: 8px; max-width: 34em; }
 
-/* Updates + sign-up */
-.updates { display: grid; gap: 24px; align-items: center; }
+/* Sign-up form */
 .notify-form { display: flex; gap: 8px; max-width: 460px; }
 .notify-input { flex: 1; min-width: 0; height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: 15px; }
 .notify-input:focus { outline: 1px solid var(--accent); }
@@ -112,7 +110,6 @@ footer { border-top: 1px solid var(--line); padding: 64px 0 40px; font-size: 14p
 @media (min-width: 860px) {
   .spot { grid-template-columns: 1fr 1fr; }
   .principles { grid-template-columns: repeat(3, 1fr); }
-  .updates { grid-template-columns: 1fr 1fr; }
   .foot { grid-template-columns: 2fr 1fr 1fr 1fr; }
   .foot .brand { grid-column: auto; }
 }
@@ -128,3 +125,10 @@ footer { border-top: 1px solid var(--line); padding: 64px 0 40px; font-size: 14p
   .notify-form { flex-direction: column; }
   .notify-form .btn { justify-content: center; }
 }
+
+/* Sign-up panel */
+.signup-wrap { padding: 72px 0 120px; }
+.signup { display: grid; gap: 24px; align-items: center; padding: 40px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); }
+.signup h2 { font-size: clamp(26px, 3.4vw, 36px); margin-bottom: 8px; }
+@media (min-width: 860px) { .signup { grid-template-columns: 1fr 1fr; padding: 56px; } }
+@media (max-width: 640px) { .signup-wrap { padding-bottom: 80px; } .signup { padding: 28px 22px; } }
