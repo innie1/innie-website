@@ -94,7 +94,7 @@ footer a{color:#e0c27f;font-weight:700}
 </div></header>
 
 <div class="hero">
-  <img src="https://images.unsplash.com/photo-1763429338698-439aa108e7fb?auto=format&fit=crop&w=1800&q=70" alt="Banquet hall set with round tables for a reception">
+  <img src="https://images.unsplash.com/photo-1666617710768-425d2d9088f8?auto=format&fit=crop&w=1800&q=70" alt="Banquet hall set with round tables for a reception">
   <div class="w">
     <h1>Weddings, birthdays and big days in Effurun.</h1>
     <p>A hall for up to 800 guests, a garden for evening parties and a meeting room, near PTI Junction. Light is steady all day.</p>
@@ -170,7 +170,7 @@ footer a{color:#e0c27f;font-weight:700}
 {
 const U=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=65`;
 const packs=[["Classic","₦450,000",["Hall for 8 hours","Chairs and tables","Basic decoration","Generator"],0],["Gold","₦850,000",["Hall for 12 hours","Full decoration","Sound system and stage","Bridal room","Generator"],1],["Royal","₦1,500,000",["Whole day","Premium decoration","Sound, lights and screens","Bridal room and VIP lounge","Ushers and security"],0]];
-const gal=[["1666617710768-425d2d9088f8","Wedding reception","big"],["1661332306744-70f9ed1a7f40","Traditional wedding","tall"],["1511795409834-ef04bbd61622","Table setting",""],["1526568929-7cdd510e77fd","Grand Hall lights",""],["1768508951405-10e83c4a2872","Dinner setup",""],["1790563378465-572d52edf0b1","Couple's entrance",""]];
+const gal=[["1712314947761-a8d718bd8c32","Reception under the chandeliers","big"],["1661332306744-70f9ed1a7f40","Traditional wedding","tall"],["1511795409834-ef04bbd61622","Table setting",""],["1526568929-7cdd510e77fd","Grand Hall lights",""],["1768508951405-10e83c4a2872","Dinner setup",""],["1790563378465-572d52edf0b1","Couple's entrance",""]];
 document.getElementById("pl").innerHTML=packs.map(p=>`<div class="p${p[3]?" fav":""}"><h3>${p[3]?'<span class="tag">Most booked</span>':""}${p[0]}</h3><p class="amt">${p[1]}</p><ul>${p[2].map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("");
 document.getElementById("gal").innerHTML=gal.map(g=>`<figure class="${g[2]}"><img src="${U(g[0])}" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join("");
 document.getElementById("f").addEventListener("submit",e=>{
