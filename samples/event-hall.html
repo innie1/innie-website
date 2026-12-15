@@ -4,202 +4,183 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Ivory Court Event Centre · Effurun</title>
+<title>Ivory Court Event Centre, Effurun</title>
 <meta name="description" content="Sample event centre website by INNIE GROUP.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@400;500;700&display=swap">
 <style>
-:root{--plum:#2a0e2c;--plum2:#3b1640;--blush:#f7e1da;--ink:#1d0b1f;--paper:#fbf6f3;--gold:#e9b949;--muted:#7d6b7f;--line:rgba(42,14,44,.12)}
+:root{--g:#1d3a2a;--g2:#2c5240;--cream:#f4efe6;--gold:#b98b2e;--ink:#1b1b18;--mut:#6b6a62;--line:#ddd6c8}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit;text-decoration:none}
-h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Karla,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.05;margin:0}
 p{margin:0}
-.w{max-width:1180px;margin:0 auto;padding:0 20px}
-.demo{background:var(--ink);color:#e8d9e9;font-size:13px;text-align:center;padding:8px 16px}
-.demo a{color:var(--gold);font-weight:600}
-header{position:sticky;top:0;z-index:9;background:rgba(42,14,44,.92);backdrop-filter:blur(10px);color:var(--blush)}
-header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-family:'Playfair Display',serif;font-size:21px;font-weight:600}
-.brand small{display:block;font:500 11px Inter;opacity:.7;margin-top:-2px}
-nav{display:flex;gap:26px;font-size:14px}
-nav a{opacity:.85}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
-.gold{background:var(--gold);color:var(--ink)}
-.ghost{border:1px solid rgba(247,225,218,.4);color:var(--blush)}
-.hero{background:var(--plum);color:var(--blush);padding:56px 0 0;overflow:hidden}
-.hero .w{display:grid;gap:36px}
-.hero h1{font-size:clamp(40px,7vw,68px);color:#fff}
-.hero p{font-size:18px;opacity:.85;max-width:30em;margin:18px 0 28px}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;font-size:14px;opacity:.85}
-.facts b{display:block;font:600 26px 'Playfair Display',serif;color:#fff}
-.art{align-self:end}
-.art svg{display:block;width:100%;height:auto}
-section{padding:84px 0}
-.k{color:var(--muted);font-size:14px;font-weight:500;margin-bottom:10px}
-h2{font-size:clamp(32px,4.6vw,46px);max-width:16ch}
-.lead{color:var(--muted);max-width:34em;margin-top:14px}
-.halls{display:grid;gap:16px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.hall{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.hall .pic{height:170px}
-.hall div.t{padding:22px}
-.hall h3{font-size:26px}
-.hall p{color:var(--muted);margin-top:6px}
-.hall .cap{display:inline-block;margin-top:14px;background:var(--blush);color:var(--plum);font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
-.pk{background:var(--plum2);color:var(--blush)}
-.pk h2{color:#fff}.pk .k,.pk .lead{color:#c9b3ca}
-.packs{display:grid;gap:16px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
-.pack{border:1px solid rgba(247,225,218,.18);border-radius:18px;padding:28px}
-.pack.top{background:var(--blush);color:var(--ink);border-color:var(--blush)}
-.pack h3{font-size:24px}
-.price{font:600 36px 'Playfair Display',serif;margin:10px 0 16px}
-.pack ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
-.pack li::before{content:"✓";margin-right:10px;color:var(--gold)}
-.pack.top li::before{color:var(--plum)}
-.note{font-size:13px;opacity:.7;margin-top:18px}
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:10px}
-.gal figure{flex:0 0 min(78%,340px);scroll-snap-align:start;margin:0}
-.gal .pic{height:240px;border-radius:16px}
-.gal figcaption{font-size:14px;color:var(--muted);margin-top:8px}
-.arrows{display:flex;gap:8px;margin-top:14px}
-.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer}
-.book{display:grid;gap:40px}
-form{display:grid;gap:14px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
-label{display:grid;gap:6px;font-size:14px;font-weight:500}
-input,select{height:48px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font:16px Inter,sans-serif;background:var(--paper);color:var(--ink)}
-input:focus,select:focus,.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
-#out{display:none;font-size:14px;color:var(--muted)}
-#out a{color:var(--plum);font-weight:600;text-decoration:underline}
-.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff}
-.map .t{padding:20px 22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
-.map a.btn{background:var(--plum);color:#fff;height:42px}
-footer{background:var(--ink);color:#cbb8cc;padding:48px 0 28px;font-size:14px}
-footer .w{display:grid;gap:24px}
-footer .brand{color:#fff}
-.by{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-.by a{color:var(--gold);font-weight:600}
-.pic.a{background:radial-gradient(circle at 50% 0,#ffe7b0 0 8%,transparent 30%),linear-gradient(180deg,#6b2a5e,#2a0e2c)}
-.pic.b{background:radial-gradient(circle at 25% 30%,#f9d8a2 0 5%,transparent 20%),radial-gradient(circle at 75% 25%,#f9d8a2 0 5%,transparent 20%),linear-gradient(180deg,#9bbf8a,#3c6b45)}
-.pic.c{background:linear-gradient(180deg,#e9e1dc 0 55%,#bca9a0 55%)}
-@media(min-width:900px){.hero .w{grid-template-columns:1.05fr 1fr;align-items:center}.book{grid-template-columns:1fr 1fr;align-items:start}footer .w{grid-template-columns:2fr 1fr 1fr}}
-@media(max-width:700px){nav a:not(.btn){display:none}section{padding:64px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+.demo{background:var(--cream);font-size:13px;text-align:center;padding:7px 14px;color:var(--mut)}
+.demo a{color:var(--g);font-weight:700}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font:400 22px 'DM Serif Display',serif;text-decoration:none;color:var(--g)}
+nav{display:flex;align-items:center;gap:24px;font-size:15px}
+nav a{text-decoration:none}
+.call{background:var(--g);color:#fff;padding:9px 16px;border-radius:4px;font-weight:700;font-size:14px}
+.hero{position:relative;height:min(82vh,720px);min-height:520px;color:#fff}
+.hero img{position:absolute;inset:0}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,25,18,.85) 0,rgba(15,25,18,.35) 55%,rgba(15,25,18,.1))}
+.hero .w{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:48px}
+.hero h1{font-size:clamp(42px,7vw,76px);max-width:13ch}
+.hero p{margin:14px 0 24px;font-size:18px;max-width:32em;opacity:.92}
+.btn{display:inline-block;padding:14px 22px;border-radius:4px;font-weight:700;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.b1{background:var(--gold);color:#fff}
+.b2{border:1px solid rgba(255,255,255,.6);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.strip{background:var(--g);color:#e9e4d6}
+.strip .w{display:flex;flex-wrap:wrap;gap:12px 40px;padding-top:20px;padding-bottom:20px;font-size:15px}
+.strip b{color:#fff;font-size:18px;margin-right:6px}
+section{padding:80px 0}
+.eyebrow{color:var(--gold);font-weight:700;font-size:14px;margin-bottom:10px}
+h2{font-size:clamp(34px,4.8vw,50px);max-width:15ch}
+.halls{display:grid;gap:20px;margin-top:40px}
+.hall .ph{aspect-ratio:4/3;overflow:hidden;border-radius:3px}
+.hall h3{font-size:28px;margin-top:16px}
+.hall p{color:var(--mut);margin-top:4px}
+.hall .cap{font-weight:700;color:var(--g)}
+.side{display:grid;gap:20px}
+.side .hall{display:grid;grid-template-columns:42% 1fr;gap:16px;align-items:center}
+.side .hall h3{margin-top:0;font-size:24px}
+.side .ph{aspect-ratio:1}
+.pk{background:var(--cream)}
+.plist{margin-top:36px;border-top:2px solid var(--ink)}
+.p{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.p h3{font-size:28px}
+.p .amt{font:400 30px 'DM Serif Display',serif;color:var(--g);text-align:right}
+.p ul{grid-column:1/-1;margin:0;padding:0;list-style:none;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.p.fav{background:#fff;padding:24px 18px;margin:0 -18px;border-left:4px solid var(--gold)}
+.p .tag{font:700 12px Karla;color:var(--gold);display:block;margin-bottom:4px}
+.fine{font-size:13px;color:var(--mut);margin-top:14px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:160px;gap:8px;margin-top:36px}
+.gal figure{margin:0;overflow:hidden;position:relative;border-radius:2px}
+.gal figcaption{position:absolute;left:0;bottom:0;right:0;padding:24px 10px 8px;font-size:13px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent)}
+.gal .big{grid-column:span 2;grid-row:span 2}
+.gal .tall{grid-row:span 2}
+.book{background:var(--g);color:#fff}
+.book .eyebrow{color:#e0c27f}
+.bk{display:grid;gap:36px}
+form{display:grid;gap:14px;background:#fff;color:var(--ink);padding:24px;border-radius:4px}
+label{display:grid;gap:5px;font-size:14px;font-weight:700}
+input,select{height:48px;border:1px solid var(--line);border-radius:3px;padding:0 12px;font:16px Karla,sans-serif;background:#fff;color:var(--ink)}
+input:focus,select:focus,.btn:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+#out{display:none;font-size:14px;color:var(--mut)}
+#out a{color:var(--g);font-weight:700}
+.info p{margin-top:12px;color:#d9e2da}
+.info b{color:#fff}
+.map{margin-top:24px;height:240px;border-radius:4px;overflow:hidden;border:0}
+.map iframe{width:100%;height:100%;border:0}
+footer{background:#13261b;color:#b9c4bb;font-size:14px;padding:36px 0}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#e0c27f;font-weight:700}
+@media(min-width:880px){.halls{grid-template-columns:1.25fr 1fr}.bk{grid-template-columns:1fr 1fr;align-items:start}.gal{grid-auto-rows:200px}}
+@media(max-width:700px){nav .hide{display:none}.gal{grid-template-columns:1fr 1fr}.gal .big{grid-column:span 2;grid-row:span 1}.side .hall{grid-template-columns:38% 1fr}section{padding:60px 0}}
 </style>
 </head>
 <body>
-<div class="demo">Sample website made by INNIE GROUP. <a href="https://wa.me/2349028733212?text=Hi%20INNIE%2C%20I%20saw%20the%20event%20centre%20sample%20site" target="_blank" rel="noopener">Want one like this?</a></div>
+<div class="demo">This is a sample website made by INNIE GROUP. <a href="https://wa.me/2349028733212?text=Hi%20INNIE%2C%20I%20saw%20the%20event%20centre%20sample%20site" target="_blank" rel="noopener">Get one for your business</a></div>
 <header><div class="w">
-  <a class="brand" href="#">Ivory Court<small>Event Centre · Effurun</small></a>
-  <nav><a href="#halls">Halls</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a class="btn gold" style="height:38px;padding:0 16px" href="#book">Book a date</a></nav>
+  <a class="logo" href="#">Ivory Court</a>
+  <nav><a class="hide" href="#halls">Halls</a><a class="hide" href="#prices">Prices</a><a class="hide" href="#photos">Photos</a><a class="call" href="#book">Book a viewing</a></nav>
 </div></header>
 
-<main>
-<section class="hero"><div class="w">
-  <div>
-    <h1>Your big day deserves the right hall.</h1>
-    <p>Weddings, birthdays, conferences and send-offs in the heart of Effurun. Air-conditioned halls, steady power and parking for your guests.</p>
-    <div class="row"><a class="btn gold" href="#book">Check a date</a><a class="btn ghost" href="#packages">See packages</a></div>
-    <div class="facts"><div><b>800</b>guests, Grand Hall</div><div><b>24/7</b>power backup</div><div><b>150</b>car spaces</div></div>
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1763429338698-439aa108e7fb?auto=format&fit=crop&w=1800&q=70" alt="Banquet hall set with round tables for a reception">
+  <div class="w">
+    <h1>Weddings, birthdays and big days in Effurun.</h1>
+    <p>A hall for up to 800 guests, a garden for evening parties and a meeting room, near PTI Junction. Light is steady all day.</p>
+    <div class="row"><a class="btn b1" href="#book">Check if your date is free</a><a class="btn b2" href="#prices">See prices</a></div>
   </div>
-  <div class="art" aria-hidden="true">
-  <svg viewBox="0 0 560 420">
-    <defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2257"/><stop offset="1" stop-color="#2a0e2c"/></linearGradient>
-    <radialGradient id="gl"><stop offset="0" stop-color="#ffe9b8"/><stop offset="1" stop-color="#ffe9b8" stop-opacity="0"/></radialGradient></defs>
-    <path d="M40 420V150Q40 40 150 40H410Q520 40 520 150V420Z" fill="#4a1a4b"/>
-    <path d="M70 420V160Q70 70 160 70H400Q490 70 490 160V420Z" fill="url(#fl)"/>
-    <g fill="#6b2a68"><path d="M110 420V210q0-40 40-40t40 40v210z"/><path d="M370 420V210q0-40 40-40t40 40v210z"/></g>
-    <g><line x1="280" y1="70" x2="280" y2="120" stroke="#e9b949" stroke-width="2"/><circle cx="280" cy="140" r="70" fill="url(#gl)" opacity=".6"/>
-    <path d="M240 125h80l-12 26h-56z" fill="#e9b949"/><g fill="#fff6dc"><circle cx="246" cy="155" r="4"/><circle cx="263" cy="160" r="4"/><circle cx="280" cy="162" r="4"/><circle cx="297" cy="160" r="4"/><circle cx="314" cy="155" r="4"/></g></g>
-    <rect x="70" y="340" width="420" height="80" fill="#f7e1da" opacity=".14"/>
-    <g fill="#f7e1da"><rect x="150" y="300" width="260" height="22" rx="4" opacity=".9"/><rect x="160" y="322" width="8" height="40"/><rect x="392" y="322" width="8" height="40"/></g>
-    <g fill="#e9b949"><circle cx="200" cy="294" r="9"/><circle cx="280" cy="292" r="11"/><circle cx="360" cy="294" r="9"/></g>
-    <g fill="#f7e1da" opacity=".85"><ellipse cx="120" cy="392" rx="34" ry="10"/><ellipse cx="440" cy="392" rx="34" ry="10"/><ellipse cx="280" cy="398" rx="40" ry="10"/></g>
-  </svg></div>
-</div></section>
+</div>
+<div class="strip"><div class="w"><span><b>800</b>guests seated</span><span><b>24 hr</b>generator backup</span><span><b>150</b>cars parked inside</span><span><b>Mon–Sat</b>viewing, 9am to 6pm</span></div></div>
 
+<main>
 <section id="halls"><div class="w">
-  <p class="k">Our halls</p>
-  <h2>Three spaces, one address.</h2>
-  <p class="lead">Pick the size that fits your guest list. Every hall comes with chairs, tables and changing rooms.</p>
-  <div class="halls" id="hl"></div>
-</div></section>
-
-<section class="pk" id="packages"><div class="w">
-  <p class="k">Packages</p>
-  <h2>Clear prices, no surprises.</h2>
-  <p class="lead">Every package includes security, cleaning and power backup for the full event.</p>
-  <div class="packs" id="pks"></div>
-  <p class="note">Sample prices for this demo site.</p>
-</div></section>
-
-<section id="gallery"><div class="w">
-  <p class="k">Gallery</p>
-  <h2>Set up for every kind of day.</h2>
-  <div class="gal" id="gal"></div>
-  <div class="arrows"><button type="button" id="pv" aria-label="Previous">←</button><button type="button" id="nx" aria-label="Next">→</button></div>
-</div></section>
-
-<section id="book" style="background:var(--blush)"><div class="w book">
-  <div>
-    <p class="k">Book a date</p>
-    <h2>Tell us about your event.</h2>
-    <p class="lead">Fill this in and it opens WhatsApp with your details ready to send. We reply the same day.</p>
-    <div class="map" style="margin-top:28px">
-      <svg viewBox="0 0 600 260" aria-hidden="true" style="display:block;width:100%"><rect width="600" height="260" fill="#efe6df"/>
-        <g stroke="#fff" stroke-width="16" fill="none"><path d="M0 170C150 150 260 190 600 120"/><path d="M220 0L280 260"/></g>
-        <g stroke="#fff" stroke-width="8" fill="none"><path d="M0 60L600 90"/><path d="M430 0L470 260"/></g>
-        <path d="M260 40C330 30 380 70 360 120" stroke="#b9d3e6" stroke-width="20" fill="none" opacity=".7"/>
-        <g transform="translate(300 150)"><circle r="34" fill="#2a0e2c" opacity=".12"/><path d="M0-34c-14 0-24 10-24 23 0 17 24 37 24 37s24-20 24-37c0-13-10-23-24-23z" fill="#c0392b"/><circle cy="-11" r="8" fill="#fff"/></g></svg>
-      <div class="t"><div><b>Ivory Court Event Centre</b><br><span style="color:var(--muted);font-size:14px">Effurun, Delta State</span></div>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Effurun%2C%20Delta%20State" target="_blank" rel="noopener">Get directions</a></div>
+  <p class="eyebrow">Our spaces</p>
+  <h2>Choose a space that fits your guests.</h2>
+  <div class="halls">
+    <article class="hall">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1768851142332-75f3d1b47452?auto=format&fit=crop&w=1200&q=70" alt="Grand Hall set with round tables" loading="lazy"></div>
+      <h3>Grand Hall</h3>
+      <p><span class="cap">Up to 800 guests.</span> Stage, dance floor, bridal room and a kitchen for your caterer.</p>
+    </article>
+    <div class="side">
+      <article class="hall">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=70" alt="Garden with a gazebo" loading="lazy"></div>
+        <div><h3>Garden Court</h3><p><span class="cap">Up to 300 guests.</span> Open lawn with lights for evening parties and introductions.</p></div>
+      </article>
+      <article class="hall">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1524824267900-2fa9cbf7a506?auto=format&fit=crop&w=700&q=70" alt="Room set with tables" loading="lazy"></div>
+        <div><h3>Board Room</h3><p><span class="cap">Up to 40 people.</span> For meetings, trainings and small church events.</p></div>
+      </article>
     </div>
+  </div>
+</div></section>
+
+<section class="pk" id="prices"><div class="w">
+  <p class="eyebrow">Prices</p>
+  <h2>Know the cost before you come.</h2>
+  <div class="plist" id="pl"></div>
+  <p class="fine">Sample prices for this demo site. Caution fee is paid back after the event.</p>
+</div></section>
+
+<section id="photos"><div class="w">
+  <p class="eyebrow">Photos</p>
+  <h2>How the halls look on the day.</h2>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="book" id="book"><div class="w bk">
+  <div class="info">
+    <p class="eyebrow">Book</p>
+    <h2>Is your date still free?</h2>
+    <p>Fill the form. It opens WhatsApp with your details, and we reply the same day. You can also come and see the hall before you pay anything.</p>
+    <p><b>Address:</b> Near PTI Junction, Effurun, Delta State.</p>
+    <div class="map"><iframe title="Map of Effurun" loading="lazy" src="https://www.google.com/maps?q=PTI%20Junction%20Effurun&output=embed"></iframe></div>
   </div>
   <form id="f">
     <label>Your name<input id="nm" required autocomplete="name"></label>
     <div class="two">
-      <label>Event date<input id="dt" type="date" required></label>
-      <label>Guests<input id="gs" type="number" min="10" step="10" placeholder="200" required></label>
+      <label>Date<input id="dt" type="date" required></label>
+      <label>Number of guests<input id="gs" type="number" min="10" step="10" placeholder="300" required></label>
     </div>
-    <label>Type of event<select id="ty"><option>Wedding</option><option>Birthday</option><option>Conference</option><option>Send-off</option><option>Church event</option><option>Other</option></select></label>
-    <label>Hall<select id="hs"></select></label>
-    <button class="btn gold" type="submit">Send on WhatsApp</button>
+    <label>Type of event<select id="ty"><option>Wedding</option><option>Introduction</option><option>Birthday</option><option>Send-forth</option><option>Burial reception</option><option>Church event</option><option>Meeting or training</option></select></label>
+    <label>Space<select id="hs"><option>Grand Hall</option><option>Garden Court</option><option>Board Room</option><option>Not sure yet</option></select></label>
+    <button class="btn b1" type="submit">Send on WhatsApp</button>
     <p id="out"></p>
   </form>
 </div></section>
 </main>
 
 <footer><div class="w">
-  <div><p class="brand">Ivory Court</p><p style="margin-top:8px">Event Centre, Effurun, Delta State.<br>Open for viewing Monday to Saturday, 9 AM to 6 PM.</p></div>
-  <div><p style="color:#fff;font-weight:600;margin-bottom:8px">Visit</p><p>Halls<br>Packages<br>Gallery</p></div>
-  <div><p style="color:#fff;font-weight:600;margin-bottom:8px">Talk to us</p><p>WhatsApp booking<br>Viewing by appointment</p></div>
-  <div class="by" style="grid-column:1/-1"><span>Sample site. Names, prices and photos are for demonstration.</span><span>Website by <a href="https://innie-website-three.vercel.app" target="_blank" rel="noopener">INNIE GROUP</a></span></div>
+  <span>Ivory Court Event Centre, Effurun. Sample site: names, prices and photos are for demonstration.</span>
+  <span>Website by <a href="https://innie-website-three.vercel.app" target="_blank" rel="noopener">INNIE GROUP</a></span>
 </div></footer>
 
 <script>
 {
-const WA="2349028733212";
-const halls=[["Grand Hall","Our biggest room, with a stage, dance floor and bridal suite.","Up to 800 guests","a"],["Garden Court","Open-air lawn with string lights for evening parties.","Up to 300 guests","b"],["Board Room","Quiet, bright room for meetings and trainings.","Up to 40 guests","c"]];
-const packs=[["Classic","₦450,000",["Hall for 8 hours","Chairs and tables","Basic decoration","Power backup"],0],["Gold","₦850,000",["Hall for 12 hours","Full decoration","Sound system and MC stage","Bridal suite","Power backup"],1],["Royal","₦1,500,000",["Hall for the full day","Premium decoration","Sound, lights and screens","Bridal suite and VIP lounge","Ushers and security"],0]];
-const gal=[["a","Wedding reception, Grand Hall"],["b","Evening birthday, Garden Court"],["c","Company training, Board Room"],["a","Church thanksgiving, Grand Hall"]];
-document.getElementById("hl").innerHTML=halls.map(h=>`<article class="hall"><div class="pic ${h[3]}"></div><div class="t"><h3>${h[0]}</h3><p>${h[1]}</p><span class="cap">${h[2]}</span></div></article>`).join("");
-document.getElementById("pks").innerHTML=packs.map(p=>`<div class="pack${p[3]?" top":""}"><h3>${p[0]}</h3><p class="price">${p[1]}</p><ul>${p[2].map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("");
-document.getElementById("gal").innerHTML=gal.map(g=>`<figure><div class="pic ${g[0]}"></div><figcaption>${g[1]}</figcaption></figure>`).join("");
-document.getElementById("hs").innerHTML=halls.map(h=>`<option>${h[0]}</option>`).join("");
-const gl=document.getElementById("gal");
-const step=d=>gl.scrollBy({left:d*gl.clientWidth*.8,behavior:"smooth"});
-document.getElementById("pv").onclick=()=>step(-1);document.getElementById("nx").onclick=()=>step(1);
+const U=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=65`;
+const packs=[["Classic","₦450,000",["Hall for 8 hours","Chairs and tables","Basic decoration","Generator"],0],["Gold","₦850,000",["Hall for 12 hours","Full decoration","Sound system and stage","Bridal room","Generator"],1],["Royal","₦1,500,000",["Whole day","Premium decoration","Sound, lights and screens","Bridal room and VIP lounge","Ushers and security"],0]];
+const gal=[["1666617710768-425d2d9088f8","Wedding reception","big"],["1661332306744-70f9ed1a7f40","Traditional wedding","tall"],["1511795409834-ef04bbd61622","Table setting",""],["1526568929-7cdd510e77fd","Grand Hall lights",""],["1768508951405-10e83c4a2872","Dinner setup",""],["1790563378465-572d52edf0b1","Couple's entrance",""]];
+document.getElementById("pl").innerHTML=packs.map(p=>`<div class="p${p[3]?" fav":""}"><h3>${p[3]?'<span class="tag">Most booked</span>':""}${p[0]}</h3><p class="amt">${p[1]}</p><ul>${p[2].map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("");
+document.getElementById("gal").innerHTML=gal.map(g=>`<figure class="${g[2]}"><img src="${U(g[0])}" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join("");
 document.getElementById("f").addEventListener("submit",e=>{
   e.preventDefault();
   const v=id=>document.getElementById(id).value.trim();
-  const msg=`Hello Ivory Court, I'm ${v("nm")}. I'd like to book the ${v("hs")} for a ${v("ty").toLowerCase()} on ${v("dt")} for about ${v("gs")} guests. Is the date free?`;
-  const url=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
-  const o=document.getElementById("out");o.style.display="block";o.innerHTML="";
-  const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="Open WhatsApp to send your request";
-  o.append("Your message is ready. ",a);
-  const w=window.open(url,"_blank");
+  const msg=`Good day Ivory Court. My name is ${v("nm")}. I want to book the ${v("hs")} for a ${v("ty").toLowerCase()} on ${v("dt")}, about ${v("gs")} guests. Is the date free?`;
+  const url=`https://wa.me/2349028733212?text=${encodeURIComponent(msg)}`;
+  const o=document.getElementById("out");o.style.display="block";o.textContent="Your message is ready. ";
+  const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="Open WhatsApp to send it";o.append(a);
+  window.open(url,"_blank");
 });
 }
 </script>
